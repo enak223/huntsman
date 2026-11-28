@@ -420,6 +420,7 @@ https://single-node-wazuh.indexer-1:9200/wazuh-alerts-*/_search
 - `.gitignore` excludes all `.env` files and Postman environments with real values
 - All attack simulations were performed in an **isolated lab environment only**
 - Lab VMs run on a private VMnet — no exposure to production or external networks
+- TLS certificate verification is turned off in the n8n HTTP Request nodes that query the Wazuh indexer, because the homelab indexer uses a self-signed certificate. Turn it back on (or trust the Wazuh CA) before pointing these workflows at anything outside an isolated lab.
 
 ---
 
