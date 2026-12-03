@@ -441,7 +441,7 @@ https://single-node-wazuh.indexer-1:9200/wazuh-alerts-*/_search
 | v1.0 | Threat Hunter Agent 2.0 with memory and multi-step reasoning | 🔲 Future |
 | v1.1 | VirusTotal API integration for IOC enrichment | 🔲 Future |
 | v1.2 | Export threat hunt findings to MISP | 🔲 Future |
-| v1.3 | GhostNet + NullByte unified risk dashboard | 🔲 Future |
+| v1.3 | GhostNet + CVETriage unified risk dashboard | 🔲 Future |
 
 ---
 
